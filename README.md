@@ -1,5 +1,7 @@
 # Hi, I'm @albenbagabaldo 👋
 
+[LinkedIn](https://www.linkedin.com/in/albenbagabaldo/) · [Google Scholar](https://scholar.google.com/citations?user=6mAR2LIAAAAJ)
+
 I'm a civil and environmental engineer working on transportation, urban mobility, and resilient infrastructure. I use geospatial data science, traffic simulation, network analysis, and AI to understand how people and cities move.
 
 ## What I'm working on
